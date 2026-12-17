@@ -305,8 +305,9 @@
 
     .notes-card { margin-top: 0; }
     .notes { display: grid; gap: 10px; }
-    .note-row { display: grid; grid-template-columns: 94px minmax(0, 1fr); gap: 12px; font-size: .82rem; line-height: 1.55; }
-    .note-row .k { color: var(--muted); font-weight: 600; }
+    .note-row { display: grid; gap: 2px; padding-top: 10px; border-top: 1px solid var(--hair); font-size: .82rem; line-height: 1.55; }
+    .note-row:first-child { padding-top: 0; border-top: 0; }
+    .note-row .k { color: var(--muted); font-size: .72rem; font-weight: 600; }
     .note-row .v { color: var(--ink); }
 
     /* ---------- monthly ---------- */
@@ -622,8 +623,8 @@
       .hstat span { font-size: .74rem; }
       .hstat strong { margin-top: 0; }
       .tab { min-width: 58px; padding: 8px 12px; font-size: .82rem; }
+      .chart-label { font-size: 16px; }
       .fields-grid { grid-template-columns: 1fr; }
-      .note-row { grid-template-columns: 1fr; gap: 1px; }
       .month-card summary { grid-template-columns: 54px minmax(0, 1fr); }
       .m-amt { grid-column: 2; text-align: left; }
       .m-amt small { display: inline; margin-right: 4px; }
