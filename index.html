@@ -391,7 +391,7 @@
       line-height: 1.65;
       border: 1px solid var(--hair);
       border-radius: 18px;
-      background: rgba(255, 255, 255, .28);
+      background: var(--glass-lo);
     }
     .assumption strong { color: var(--ink); font-weight: 700; }
 
@@ -434,7 +434,7 @@
       margin-top: 1px;
       border: 1.5px solid var(--hair);
       border-radius: 999px;
-      background: rgba(255, 255, 255, .35);
+      background: var(--glass-lo);
       color: #fff;
       font-size: 12px;
       font-weight: 900;
@@ -563,12 +563,12 @@
       padding: 9px 12px;
       border: 1px solid var(--glass-border);
       border-radius: 14px;
-      background: rgba(255, 255, 255, .38);
+      background: var(--glass-lo);
       color: var(--ink);
       font-size: .84rem;
       font-weight: 600;
     }
-    .derived { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; margin: 4px 0 22px; padding: 16px; border-radius: 18px; background: rgba(255, 255, 255, .3); border: 1px solid var(--hair); }
+    .derived { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; margin: 4px 0 22px; padding: 16px; border-radius: 18px; background: var(--glass-lo); border: 1px solid var(--hair); }
     .derived div { min-width: 0; }
     .derived span { display: block; color: var(--muted); font-size: .68rem; }
     .derived strong { display: block; margin-top: 2px; font-size: .82rem; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -639,6 +639,12 @@
         padding-bottom: calc(22px + env(safe-area-inset-bottom));
       }
       .sheet-actions button { flex: 1; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .tab:hover { background: rgba(255, 255, 255, .08); }
+      .step-btn:hover { background: rgba(255, 255, 255, .12); }
+      .check-row.done { background: linear-gradient(180deg, rgba(143, 203, 170, .16), rgba(143, 203, 170, .08)); }
+      .milestone { color: var(--accent); }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .001ms !important; transition-duration: .001ms !important; }
