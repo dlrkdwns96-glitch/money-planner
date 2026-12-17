@@ -303,7 +303,7 @@
     .gp-row .gp-name { color: var(--ink); line-height: 1.35; min-width: 0; }
     .gp-row strong { flex: none; color: var(--accent); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
-    .notes-card { margin-top: 14px; }
+    .notes-card { margin-top: 0; }
     .notes { display: grid; gap: 10px; }
     .note-row { display: grid; grid-template-columns: 94px minmax(0, 1fr); gap: 12px; font-size: .82rem; line-height: 1.55; }
     .note-row .k { color: var(--muted); font-weight: 600; }
@@ -699,6 +699,7 @@
 
       <section class="panel active" id="panel-summary" role="tabpanel" aria-labelledby="tab-summary">
         <div class="grid-2">
+          <div class="stack">
           <article class="card">
             <h2 class="card-title">저축 흐름</h2>
             <div class="legend" aria-hidden="true">
@@ -707,6 +708,12 @@
             </div>
             <svg id="savingsChart" viewBox="0 0 600 240" role="img" aria-label="12개월 동안의 누적 가용 저축과 주거 목돈 흐름"></svg>
           </article>
+
+          <section class="card notes-card">
+            <h2 class="card-title">메모</h2>
+            <div class="notes" id="insights"></div>
+          </section>
+          </div>
 
           <div class="stack">
             <article class="card">
@@ -721,11 +728,6 @@
             </article>
           </div>
         </div>
-
-        <section class="card notes-card">
-          <h2 class="card-title">메모</h2>
-          <div class="notes" id="insights"></div>
-        </section>
       </section>
 
       <section class="panel" id="panel-monthly" role="tabpanel" aria-labelledby="tab-monthly">
